@@ -1,0 +1,11 @@
+[package]
+name = "oxide-sifter-executor"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+libc.workspace = true
+oxide-sifter-core = { path = "../oxide-sifter-core" }
+thiserror.workspace = true

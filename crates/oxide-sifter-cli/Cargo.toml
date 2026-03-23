@@ -1,0 +1,16 @@
+[package]
+name = "oxide-sifter-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+oxide-sifter-core = { path = "../oxide-sifter-core" }
+oxide-sifter-executor = { path = "../oxide-sifter-executor" }
+oxide-sifter-generator = { path = "../oxide-sifter-generator" }
+oxide-sifter-oracle = { path = "../oxide-sifter-oracle" }
+oxide-sifter-storage = { path = "../oxide-sifter-storage" }
+serde_json.workspace = true

@@ -1,0 +1,11 @@
+[package]
+name = "oxide-sifter-generator"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+oxide-sifter-core = { path = "../oxide-sifter-core" }
+rand.workspace = true
+thiserror.workspace = true

@@ -1,0 +1,12 @@
+[package]
+name = "oxide-sifter-oracle"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+iced-x86.workspace = true
+oxide-sifter-core = { path = "../oxide-sifter-core" }
+yaxpeax-arch.workspace = true
+yaxpeax-x86.workspace = true

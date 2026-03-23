@@ -1,0 +1,5 @@
+/target
+/data/*
+!/data/samples/
+!/data/samples/*.jsonl
+.DS_Store
